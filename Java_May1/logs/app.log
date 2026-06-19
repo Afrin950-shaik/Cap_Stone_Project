@@ -1,0 +1,10 @@
+2026-06-19 09:44:46 INFO  testNG.JPetStore - Invalid SigIn detected
+2026-06-19 09:44:52 INFO  testNG.JPetStore - Order is sent to checkout
+2026-06-19 09:44:54 INFO  testNG.JPetStore - Valid SignIn
+2026-06-19 09:44:55 INFO  testNG.JPetStore - Details are entered
+2026-06-19 09:44:55 INFO  testNG.JPetStore - Order is confirmed
+2026-06-19 09:45:01 INFO  testNG.JPetStore - Valid SignIn
+2026-06-19 09:45:06 INFO  testNG.JPetStore - Clicking Fish category
+2026-06-19 09:45:06 INFO  testNG.JPetStore - Selecting product
+2026-06-19 09:45:07 INFO  testNG.JPetStore - Adding to cart
+2026-06-19 09:45:07 INFO  testNG.JPetStore - Validating cart

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="OFF">
+
+    <Appenders>
+
+        <!-- Console logs -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} %-5level %c{1} - %msg%n"/>
+        </Console>
+
+        <!-- File logs -->
+        <File name="FileLogger" fileName="logs/app.log">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %c - %msg%n</Pattern>
+            </PatternLayout>
+        </File>
+
+    </Appenders>
+
+   <Loggers>
+
+    <!-- ✅ Your package logs -->
+    <Logger name="testNG" level="info" additivity="false">
+        <AppenderRef ref="Console"/>
+        <AppenderRef ref="FileLogger"/>
+    </Logger>
+
+    <!-- ❌ Disable other logs -->
+    <Root level="error">
+        <AppenderRef ref="Console"/>
+        <AppenderRef ref="FileLogger"/>
+    </Root>
+
+</Loggers>
+
+</Configuration>
